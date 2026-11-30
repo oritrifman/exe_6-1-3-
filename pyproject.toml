@@ -1,0 +1,15 @@
+[project]
+name = "exe6"
+version = "0.1.0"
+description = "Exercise 6 (Q1-3): Monte Carlo simulations, SymPy integration and the birthday problem in Jupyter"
+readme = "README.md"
+authors = [
+    { name = "ori trifman", email = "ori.trifman@s.afeka.ac.il" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "sympy>=1.14.0",
+]
